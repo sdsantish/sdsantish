@@ -3,7 +3,7 @@
 
 ## Education • 👨🏽‍🎓
 
-- <a target="_blank" href="https://www.uniremington.edu.co/facultades/facultad-de-ingenierias/ingenieria-de-sistemas-virtual/" style="color:currentcolor;">Systems Engineer</a> - <b>6th semester</b>
+- <a target="_blank" href="https://www.uniremington.edu.co/facultades/facultad-de-ingenierias/ingenieria-de-sistemas-virtual/" style="color:currentcolor;">Systems Engineer</a> - <b>9th semester</b>
 - <a target="_blank" href="https://drive.google.com/file/d/1dY5H_zcI4j6LQvvdKSvHJN1kgyEH_lQj/view?usp=sharing" style="color:currentcolor;">Training Software Development</a> - <b>Completed</b>
   
 ## About me • 🙋🏽‍♂️
