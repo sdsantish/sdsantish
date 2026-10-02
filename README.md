@@ -185,7 +185,7 @@ I work primarily on backend systems, but I have experience building and integrat
   <a href="https://github.com/seb4stian69">
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
-    <a href="linkedin.com/in/sebastian-17322b227">
+    <a href="https://www.linkedin.com/in/sebastiansantis">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </p>
