@@ -1,101 +1,197 @@
-# 👋 Hello everyone 👋
-<code>🤖 <¡I'm Sebastian Santis, <b>web</b> and <b>mobile</b> <s>developer</s> enthusiast!> 🔥</code>
+# 👋 Hello, I'm Sebastian Santis
 
-## Education • 👨🏽‍🎓
+### 🤖 Backend Engineer | Distributed Systems | Cloud
 
-- <a target="_blank" href="https://www.uniremington.edu.co/facultades/facultad-de-ingenierias/ingenieria-de-sistemas-virtual/" style="color:currentcolor;">Systems Engineer</a> - <b>9th semester</b>
-- <a target="_blank" href="https://drive.google.com/file/d/1dY5H_zcI4j6LQvvdKSvHJN1kgyEH_lQj/view?usp=sharing" style="color:currentcolor;">Training Software Development</a> - <b>Completed</b>
-  
-## About me • 🙋🏽‍♂️
+I build backend systems, distributed architectures and cloud-native solutions, with a focus on reliability, security, maintainability and solving real business problems through technology.
 
-I am a web developer committed to find solutions focused on the integral growth of those people with limited possibilities, I always try to help anyone who asks me for support and I think that one of the best ways to grow is helping others to do it too. I consider myself a proactive, creative, resilient and friendly person. Don't hesitate to write me if you think I can help you in any way. 😉😜
+I enjoy understanding how systems work as a whole, from business requirements to architecture, implementation and deployment.
 
-## Skills • 🎯
+---
 
-<p aling="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,redhat,arch,ubuntu,arduino," />
-  </a>
-</p>
+## 🧑‍💻 About me
 
-<hr>
+I'm a Systems Engineer focused on backend development and distributed systems.
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,md," />
-  </a>
-</p>
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,java,cs" />
-  </a>
-</p>
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,python,js,ts,r,octave" />
-  </a>
-</p>
+My professional experience includes financial platforms, enterprise integrations, SaaS products and business management systems.
 
-<hr>
+I mainly work with Java, Quarkus, Spring Boot and NestJS, building microservices, APIs, event-driven solutions and cloud-based systems.
+
+I also enjoy exploring new technologies, improving engineering practices and using AI-assisted development to solve problems faster without losing technical quality.
+
+Beyond software, I'm building **WayMaker**, a business initiative focused on helping companies identify operational problems and turn them into practical solutions through processes, technology and automation.
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend & Architecture
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=bootstrap,tailwind,sass" />
+    <img src="https://skillicons.dev/icons?i=java,spring,nestjs,nodejs,dotnet,hibernate,maven&perline=7" />
   </a>
 </p>
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img style="margin-right:8px !important;" src="https://skillicons.dev/icons?i=nestjs,dotnet,django,maven,hibernate,spring" /><img style="width: 48px; max-width: 100%;" src="https://design.jboss.org/quarkus/logo/final/SVG/quarkus_icon_rgb_reverse.svg"/>
-  </a>
-</p>
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=npm,pnpm,react,redux,angular,nodejs,express,tensorflow" />
-  </a>
-</p>
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rabbitmq,kafka,astro,graphql,jest" /><img style="width: 48px; max-width: 100%; margin-left:8px" src="https://www.simplilearn.com/ice9/free_resources_article_thumb/JMeter_Logo.png"/>
-  </a>
-</p>
-
-<hr>
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,dynamodb,redis" /><img style="width: 48px; max-width: 100%; margin-left:8px; border-radius:50%;" src="https://conectasoftware.com/wp-content/uploads/2020/07/ibm-as-400-conector-ecommerce.png"/>
+    <img src="https://skillicons.dev/icons?i=ts,js,graphql&perline=7" />
   </a>
 </p>
 
-<hr>
+<p align="left">
+  <img
+    src="https://design.jboss.org/quarkus/logo/final/SVG/quarkus_icon_rgb_reverse.svg"
+    width="48"
+    height="48"
+    alt="Quarkus"
+  />
+</p>
+
+**Architecture & Engineering**
+
+`Microservices` · `Distributed Systems` · `Hexagonal Architecture` · `Event-Driven Architecture` · `REST` · `SOAP` · `gRPC`
+
+---
+
+### 🗄️ Databases & Data
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,firebase,heroku,vercel,jenkins,azure,aws,openshift" />
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,dynamodb,sqlite,redis&perline=6" />
   </a>
 </p>
+
+**Also experienced with:** Oracle · ETL · Data Governance
+
+---
+
+### 📨 Messaging & Event-Driven Systems
+
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kubernetes,nginx,yarn" /><img style="width: 48px; max-width: 100%; margin-left:8px; border-radius:50%;" src="https://www.midvision.com/crane/wp-content/uploads/2017/11/WAS-AS.png"/>
+    <img src="https://skillicons.dev/icons?i=kafka,rabbitmq&perline=6" />
   </a>
 </p>
 
-<hr>
+**Also experienced with:** Azure Service Bus · MQ · asynchronous processing · webhooks
+
+---
+
+### ☁️ Cloud & DevOps
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=powershell,visualstudio,vscode,idea,figma,xd,ai,ps,sketchup,discord,notion" />
+    <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,openshift,nginx,jenkins,githubactions&perline=9" />
   </a>
 </p>
 
-## Languages • 🌎
+**Cloud experience**
 
-- English (B1)
-- Spanish (Native)
+AWS · Azure · API Management · Serverless · Containerized Applications · CI/CD
 
-## GitHub stats • 📈
+---
 
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=seb4stian69&theme=dark&border_radius=2.2&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+### 🔐 Security & Reliability
 
-<p dir="auto"><a href="https://github.com/seb4stian69/github-readme-stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seb4stian69&amp;layout=compact" alt="Top Langs" data-canonical-src="https://github-readme-stats.vercel.app/api/top-langs/?username=seb4stian69&amp;layout=compact" style="max-width: 100%;"></a></p>
+`JWT` · `RBAC` · `OTP` · `RSA` · `AES-256` · `Secrets Management`
+
+`Idempotency` · `Circuit Breakers` · `Timeouts` · `State Machines`
+
+`Observability` · `Structured Logging` · `OpenTelemetry` · `Dynatrace`
+
+---
+
+### 🧪 Testing & Development Tools
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=jest,postman,git,github,gitlab,vscode,idea&perline=7" />
+  </a>
+</p>
+
+---
+
+### 🎨 Frontend
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind,vite&perline=6" />
+  </a>
+</p>
+
+I work primarily on backend systems, but I have experience building and integrating frontend applications when required by the solution.
+
+---
+
+## 🚀 What I like building
+
+- Distributed backend systems
+- Microservices and modular architectures
+- Cloud-native applications
+- Enterprise integrations
+- Event-driven systems
+- Business management platforms
+- APIs and backend services
+- Automation and internal tools
+- Systems designed around reliability and maintainability
+
+---
+
+## 🧠 Currently
+
+- 🏗️ Deepening my knowledge of cloud architecture and distributed systems
+- ☁️ Working with AWS and Azure cloud technologies
+- 🤖 Exploring AI-assisted software development
+- 🧩 Building software solutions through WayMaker
+- 📚 Continuing to strengthen my backend and architecture skills
+
+---
+
+## 🎓 Education
+
+- 🎓 **Systems Engineering** — Corporación Universitaria Remington
+- 🔬 **INNOTEC Research Group** — CECAR
+
+---
+
+## 🌎 Languages
+
+- 🇪🇸 Spanish — Native
+- 🇬🇧 English — B1
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=seb4stian69&show_icons=true&hide_border=true"
+    alt="Sebastian's GitHub Stats"
+  />
+</p>
+
+<p align="left">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=seb4stian69&layout=compact&hide_border=true"
+    alt="Top Languages"
+  />
+</p>
+
+---
+
+## 🤝 Let's connect
+
+<p align="left">
+  <a href="https://github.com/seb4stian69">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+    <a href="linkedin.com/in/sebastian-17322b227">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building systems, solving problems and learning something new every day.</i>
+</p>
