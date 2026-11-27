@@ -1,30 +1,54 @@
 # 👋 Hello, I'm Sebastian Santis
 
-### 🤖 Backend Engineer | Distributed Systems | Cloud
+### 💻 Full Stack Software Engineer | Backend & Cloud Architecture
 
-I build backend systems, distributed architectures and cloud-native solutions, with a focus on reliability, security, maintainability and solving real business problems through technology.
+Building scalable web applications, enterprise software and cloud-native solutions.
 
-I enjoy understanding how systems work as a whole, from business requirements to architecture, implementation and deployment.
+I combine frontend development, backend engineering and software architecture to transform business requirements into reliable, maintainable and scalable digital products.
+
+My strongest expertise is in Java and backend engineering, with experience building enterprise integrations, distributed systems, APIs and cloud-based applications. I also work with Angular and React to develop complete web solutions.
 
 ---
 
-## 🧑‍💻 About me
+## 🧑‍💻 About Me
 
-I'm a Systems Engineer focused on backend development and distributed systems.
+I'm a Software Developer with 3–5 years of professional experience building enterprise applications and business-oriented software solutions.
 
-My professional experience includes financial platforms, enterprise integrations, SaaS products and business management systems.
+My experience includes financial platforms, enterprise integrations, SaaS products and business management systems.
 
-I mainly work with Java, Quarkus, Spring Boot and NestJS, building microservices, APIs, event-driven solutions and cloud-based systems.
+I work across the software development lifecycle, from understanding business requirements and designing system architectures to implementation, integration, testing and deployment.
 
-I also enjoy exploring new technologies, improving engineering practices and using AI-assisted development to solve problems faster without losing technical quality.
+My primary backend technologies are Java, Quarkus, Spring Boot and NestJS. On the frontend, I work with Angular, React and TypeScript.
 
-Beyond software, I'm building **WayMaker**, a business initiative focused on helping companies identify operational problems and turn them into practical solutions through processes, technology and automation.
+I'm particularly interested in:
+
+- Software Architecture and System Design
+- Distributed Systems and Microservices
+- Enterprise Application Development
+- Cloud-Native Solutions
+- Event-Driven Architectures
+- Scalable SaaS Platforms
+- Software Integration and Automation
+
+Beyond software engineering, I'm building **WayMaker**, a business initiative focused on helping companies identify operational challenges and transform them into practical solutions through technology, process optimization and automation.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend & Architecture
+### 🎨 Frontend Development
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css,tailwind,vite&perline=8" />
+  </a>
+</p>
+
+**Focus:** Component-Based Development · Responsive Interfaces · TypeScript · API Integration · Frontend Architecture
+
+---
+
+### ⚙️ Backend Development
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -33,27 +57,24 @@ Beyond software, I'm building **WayMaker**, a business initiative focused on hel
 </p>
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,graphql&perline=7" />
-  </a>
+  <img src="https://design.jboss.org/quarkus/logo/final/SVG/quarkus_icon_rgb_reverse.svg" width="48" height="48" alt="Quarkus" />
 </p>
 
-<p align="left">
-  <img
-    src="https://design.jboss.org/quarkus/logo/final/SVG/quarkus_icon_rgb_reverse.svg"
-    width="48"
-    height="48"
-    alt="Quarkus"
-  />
-</p>
-
-**Architecture & Engineering**
-
-`Microservices` · `Distributed Systems` · `Hexagonal Architecture` · `Event-Driven Architecture` · `REST` · `SOAP` · `gRPC`
+**Focus:** REST APIs · Enterprise Applications · Business Logic · Authentication · API Integration · Backend Architecture
 
 ---
 
-### 🗄️ Databases & Data
+### 🏛️ Software Architecture & Engineering
+
+`Microservices` · `Distributed Systems` · `Hexagonal Architecture` · `Event-Driven Architecture`
+
+`Modular Monoliths` · `REST` · `SOAP` · `gRPC` · `Domain-Driven Design`
+
+`Design Patterns` · `SOLID Principles` · `Clean Code` · `System Design`
+
+---
+
+### 🗄️ Databases & Data Engineering
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -61,7 +82,9 @@ Beyond software, I'm building **WayMaker**, a business initiative focused on hel
   </a>
 </p>
 
-**Also experienced with:** Oracle · ETL · Data Governance
+**Also experienced with:**
+
+Oracle · ETL · Data Governance · Database Modeling · Query Optimization
 
 ---
 
@@ -73,7 +96,9 @@ Beyond software, I'm building **WayMaker**, a business initiative focused on hel
   </a>
 </p>
 
-**Also experienced with:** Azure Service Bus · MQ · asynchronous processing · webhooks
+**Also experienced with:**
+
+Azure Service Bus · MQ · Asynchronous Processing · Webhooks · Event Integration
 
 ---
 
@@ -85,19 +110,25 @@ Beyond software, I'm building **WayMaker**, a business initiative focused on hel
   </a>
 </p>
 
-**Cloud experience**
+**Cloud & Infrastructure:**
 
-AWS · Azure · API Management · Serverless · Containerized Applications · CI/CD
+AWS · Azure · GCP · API Management · Serverless · Containerization · CI/CD · Infrastructure Automation
 
 ---
 
-### 🔐 Security & Reliability
+### 🔐 Security & Reliability Engineering
+
+**Security:**
 
 `JWT` · `RBAC` · `OTP` · `RSA` · `AES-256` · `Secrets Management`
 
-`Idempotency` · `Circuit Breakers` · `Timeouts` · `State Machines`
+**Resilience & Reliability:**
 
-`Observability` · `Structured Logging` · `OpenTelemetry` · `Dynatrace`
+`Idempotency` · `Circuit Breakers` · `Timeouts` · `Retry Policies` · `State Machines`
+
+**Observability:**
+
+`Structured Logging` · `OpenTelemetry` · `Dynatrace` · `Monitoring`
 
 ---
 
@@ -109,45 +140,36 @@ AWS · Azure · API Management · Serverless · Containerized Applications · CI
   </a>
 </p>
 
----
+**Engineering Practices:**
 
-### 🎨 Frontend
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind,vite&perline=6" />
-  </a>
-</p>
-
-I work primarily on backend systems, but I have experience building and integrating frontend applications when required by the solution.
+Unit Testing · Integration Testing · API Testing · Version Control · Code Reviews
 
 ---
 
-## 🚀 What I like building
+## 🚀 What I Build
 
-- Distributed backend systems
-- Microservices and modular architectures
-- Cloud-native applications
-- Enterprise integrations
-- Event-driven systems
-- Business management platforms
-- APIs and backend services
-- Automation and internal tools
-- Systems designed around reliability and maintainability
+- **Full Stack Applications:** Complete web solutions using modern frontend and backend technologies.
+- **Enterprise Software:** Business management platforms and applications tailored to operational needs.
+- **Backend Systems:** Robust APIs, business logic and distributed services.
+- **SaaS Platforms:** Scalable applications and multi-tenant solutions.
+- **Cloud Solutions:** Cloud-native applications and containerized deployments.
+- **System Integrations:** Communication between enterprise platforms, APIs and external services.
+- **Automation:** Software solutions that optimize processes and reduce manual work.
 
 ---
 
-## 🧠 Currently
+## 🧠 Currently Exploring
 
-- 🏗️ Deepening my knowledge of cloud architecture and distributed systems
-- ☁️ Working with AWS and Azure cloud technologies
-- 🤖 Exploring AI-assisted software development
-- 🧩 Building software solutions through WayMaker
-- 📚 Continuing to strengthen my backend and architecture skills
+- 🏗️ Advanced Software Architecture and System Design
+- ☁️ Cloud Architecture with AWS and Azure
+- 🔄 Distributed Systems and Event-Driven Architectures
+- 🤖 AI-Assisted Software Engineering
+- 📈 Scalable SaaS and Multi-Tenant Platforms
+- 🧩 Engineering Practices and Software Quality
 
 ---
 
-## 🎓 Education
+## 🎓 Education & Research
 
 - 🎓 **Systems Engineering** — Corporación Universitaria Remington
 - 🔬 **INNOTEC Research Group** — CECAR
@@ -157,41 +179,40 @@ I work primarily on backend systems, but I have experience building and integrat
 ## 🌎 Languages
 
 - 🇪🇸 Spanish — Native
-- 🇬🇧 English — B1
+- 🇬🇧 English — B1 (Intermediate)
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <p align="left">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=seb4stian69&show_icons=true&hide_border=true"
-    alt="Sebastian's GitHub Stats"
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=sdsantish&show_icons=true&hide_border=true&rank_icon=github"
+    alt="Sebastian's GitHub Statistics"
   />
-</p>
-
-<p align="left">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=seb4stian69&layout=compact&hide_border=true"
-    alt="Top Languages"
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sdsantish&layout=compact&hide_border=true"
+    alt="Most Used Programming Languages"
   />
 </p>
 
 ---
 
-## 🤝 Let's connect
+## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://github.com/seb4stian69">
-    <img src="https://skillicons.dev/icons?i=github" />
+  <a href="https://github.com/sdsantish">
+    <img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub" />
   </a>
-    <a href="https://www.linkedin.com/in/sebastiansantis">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+  <a href="https://www.linkedin.com/in/sebastiansantis">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <i>Building systems, solving problems and learning something new every day.</i>
+  <i>Engineering solutions, building systems and turning ideas into technology.</i>
 </p>
